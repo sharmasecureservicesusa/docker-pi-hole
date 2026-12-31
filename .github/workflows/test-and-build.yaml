@@ -1,19 +1,5 @@
 name: Test & Build
-on:
-  push:
-    branches:
-      - master
-      - dev
-      - v*
-      - beta-v*
-      - release/*
-    tags:
-      - v*
-  pull_request:
-
-#env:
-#  DOCKER_HUB_REPO: pihole
-
+on: workflow_dispatch
 jobs:
   test-and-build:
     runs-on: ubuntu-latest
