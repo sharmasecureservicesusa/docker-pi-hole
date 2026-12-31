@@ -1,11 +1,5 @@
 name: Build & Deploy Nightly images
-on:
-  schedule:
-    - cron: '0 2 * * *' #yolo
-
-#env:
-#  DOCKER_HUB_REPO: pihole
-
+on: workflow_dispatch
 jobs:
   test-and-build:
     runs-on: ubuntu-latest
